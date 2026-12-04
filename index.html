@@ -34,7 +34,7 @@
 
     header {
       background: #101827;
-      color: #fff;
+      color: white;
       padding: 38px 35px;
     }
 
@@ -154,20 +154,21 @@
 
   <main>
 
-    <span class="updated">Last updated: December 4, 2026</span>
+    <span class="updated">Last updated: December 5, 2026</span>
 
     <p>
       This Privacy Policy explains how Password Vault,
       a Chrome browser extension, handles your information
       when you use its password management, autofill,
-      recovery, import, export, and backup features.
+      recovery, import and export features.
     </p>
 
     <h2>1. Information We Handle</h2>
 
     <p>
-      Password Vault handles information that you voluntarily
-      enter or save in the extension, which may include:
+      Password Vault handles information that you
+      voluntarily enter or save in the extension,
+      which may include:
     </p>
 
     <ul>
@@ -183,8 +184,8 @@
 
     <p>
       Password Vault stores your saved password records
-      locally in Chrome browser storage.
-      Your password records are encrypted before storage.
+      locally in Chrome browser storage. Your password
+      records are encrypted before storage.
     </p>
 
     <p>
@@ -211,12 +212,13 @@
         <strong>Security Note:</strong>
         The "Require Password on Open" setting controls
         whether you need to enter your master password
-        each time you open the vault. Disabling this setting
-        does not disable encryption. Your vault data remains
-        encrypted using AES-256-GCM before being stored
-        in Chrome local storage. When this setting is disabled,
-        the extension retains your master password locally
-        to allow the vault to unlock automatically.
+        each time you open the vault. Disabling this
+        setting does not disable encryption. Your vault
+        data remains encrypted using AES-256-GCM before
+        being stored in Chrome local storage. When this
+        setting is disabled, the extension retains your
+        master password locally to allow automatic
+        unlocking.
       </p>
     </div>
 
@@ -235,17 +237,14 @@
     </p>
 
     <p>
-      For this functionality, the extension requests
-      permission to access the corresponding website.
-      Autofill is performed after the required website
-      permission is granted.
+      The extension requests permission to access the
+      corresponding website when required. Autofill is
+      performed using the permissions granted by you.
     </p>
 
     <p>
       Credentials are filled only when the active website
-      matches the saved website's origin. The extension
-      processes website login fields to provide the
-      autofill functionality requested by you.
+      matches the saved website's origin.
     </p>
 
     <p>
@@ -254,49 +253,7 @@
       website activity.
     </p>
 
-    <h2>4. Google Drive Backup</h2>
-
-    <p>
-      Password Vault provides an optional Google Drive
-      backup feature. You can enable this feature and
-      authorize access through Google's authentication
-      process.
-    </p>
-
-    <ul>
-      <li>Google Drive backup is optional.</li>
-      <li>Your vault backup is encrypted before it is
-          uploaded to Google Drive.</li>
-      <li>The uploaded backup contains encrypted vault
-          data rather than readable password records.</li>
-      <li>The extension uses Google's Drive API with
-          the drive.file permission.</li>
-      <li>You can manage or delete backup files from
-          your Google Drive account.</li>
-    </ul>
-
-    <p>
-      The backup encryption uses the encryption
-      mechanism implemented by Password Vault.
-      The backup contains the encrypted data and the
-      information required for restoration.
-    </p>
-
-    <p>
-      Google Drive is a third-party service. Its handling
-      of information is governed by Google's applicable
-      terms and privacy policy.
-    </p>
-
-    <p>
-      <a href="https://policies.google.com/privacy"
-         target="_blank"
-         rel="noopener noreferrer">
-        Google's Privacy Policy
-      </a>
-    </p>
-
-    <h2>5. Recovery Information</h2>
+    <h2>4. Recovery Information</h2>
 
     <p>
       Password Vault provides recovery questions and
@@ -306,8 +263,8 @@
 
     <p>
       Recovery information is processed locally using
-      the extension's cryptographic recovery mechanism.
-      Recovery information and encrypted recovery data
+      the extension's recovery mechanism. Recovery
+      metadata and encrypted recovery information
       are stored in Chrome browser storage.
     </p>
 
@@ -317,7 +274,7 @@
       prevent you from accessing your saved credentials.
     </p>
 
-    <h2>6. Import and Export</h2>
+    <h2>5. Import and Export</h2>
 
     <p>
       Password Vault provides import and export
@@ -327,7 +284,7 @@
 
     <ul>
       <li>Exported CSV files may contain usernames
-          and passwords in readable form.</li>
+          and passwords in readable, unencrypted form.</li>
       <li>Encrypted JSON backups use the extension's
           encryption mechanism.</li>
       <li>Imported files are processed locally
@@ -340,7 +297,7 @@
       sensitive login credentials.
     </p>
 
-    <h2>7. Data Sharing and Third-Party Services</h2>
+    <h2>6. Data Sharing and Third-Party Services</h2>
 
     <p>
       Password Vault does not sell your personal
@@ -353,13 +310,12 @@
     </p>
 
     <p>
-      Saved credentials are not sent to the developer's
-      servers. When you enable Google Drive backup,
-      encrypted backup data is transmitted to Google
-      Drive to provide the backup functionality.
+      Saved credentials are stored and processed locally
+      in your browser. Password Vault does not send
+      saved credentials to developer-operated servers.
     </p>
 
-    <h2>8. Data Retention and Deletion</h2>
+    <h2>7. Data Retention and Deletion</h2>
 
     <p>
       Your vault data remains in Chrome browser storage
@@ -369,17 +325,12 @@
     </p>
 
     <p>
-      Google Drive backup files remain in your Google
-      Drive account until you delete them.
-    </p>
-
-    <p>
       Exported files are stored separately wherever
       you choose to save them and must be deleted
       separately.
     </p>
 
-    <h2>9. Security</h2>
+    <h2>8. Security</h2>
 
     <p>
       Password Vault uses encryption and browser
@@ -398,7 +349,7 @@
       the extension on devices you do not trust.
     </p>
 
-    <h2>10. Changes to This Privacy Policy</h2>
+    <h2>9. Changes to This Privacy Policy</h2>
 
     <p>
       This Privacy Policy may be updated when extension
@@ -407,51 +358,38 @@
       with an updated date.
     </p>
 
-    <h2>11. Chrome Web Store Limited Use Disclosure</h2>
+    <h2>10. Chrome Web Store Limited Use Disclosure</h2>
 
     <p>
-      The use of information received from Google APIs
-      will adhere to the Chrome Web Store User Data Policy,
-      including the Limited Use requirements.
+      Password Vault handles user information only
+      to provide its disclosed password management,
+      security, recovery and autofill features.
     </p>
 
     <p>
-      User data is used only to provide the extension's
-      disclosed password management, security, recovery,
-      autofill, and backup features.
-    </p>
-
-    <p>
-      We do not sell user data or use it for personalized
+      User data is not sold or used for personalized
       advertising, creditworthiness, or lending purposes.
     </p>
 
-    <h2>12. Your Privacy Choices</h2>
+    <h2>11. Your Privacy Choices</h2>
 
     <p>
       You can manage your saved credentials, change
       your master password, configure security settings,
-      enable or disable Google Drive backup, and delete
-      saved records using the features available in
-      Password Vault.
+      and delete saved records using the features
+      available in Password Vault.
     </p>
 
-    <h2>13. Contact Information</h2>
-
-    <p>
-      If you have any questions, concerns, or requests
-      regarding this Privacy Policy or the handling
-      of your information, please contact:
-    </p>
+    <h2>12. Data Protection</h2>
 
     <p>
-      <strong>Developer:</strong> Ashish Rathod<br>
-      <strong>Product:</strong> Password Vault<br>
-      <strong>Email:</strong>
-      <a href="mailto:ashishrathodr@gmail.com">
-        ashishrathodr@gmail.com
-      </a>
+      Access to saved credentials is controlled by
+      the extension's vault security features.
+      You should protect your browser profile and
+      device with appropriate security measures.
     </p>
+
+   
 
   </main>
 
