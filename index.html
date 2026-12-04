@@ -1,136 +1,437 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for the Password Vault Chrome extension.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Password Vault Chrome Extension. Learn how credentials are stored, encrypted, and handled.">
+  <meta name="theme-color" content="#101827">
   <title>Privacy Policy | Password Vault</title>
+
   <style>
-    :root {
-      color-scheme: light;
-      --ink: #172554;
-      --muted: #53627f;
-      --blue: #315cf5;
-      --purple: #7048e8;
-      --line: #e4e9f5;
-      --panel: #f7f8ff;
+    * {
+      box-sizing: border-box;
     }
-    * { box-sizing: border-box; }
+
     body {
       margin: 0;
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-      color: #24304b;
-      background: #f3f6ff;
-      line-height: 1.7;
+      padding: 40px 18px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f3f6fb;
+      color: #263244;
+      line-height: 1.75;
     }
-    .hero {
-      padding: 54px 20px 48px;
+
+    .container {
+      max-width: 850px;
+      margin: auto;
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 35px rgba(0,0,0,0.07);
+    }
+
+    header {
+      background: #101827;
       color: white;
-      background: linear-gradient(120deg, #164bdc, #343be5 58%, #7048e8);
+      padding: 38px 35px;
     }
-    .hero-inner, main, footer { width: min(900px, calc(100% - 36px)); margin: 0 auto; }
-    .brand {
-      display: inline-flex; align-items: center; gap: 12px;
-      font-weight: 700; letter-spacing: .2px; font-size: 15px;
-      background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25);
-      padding: 9px 14px; border-radius: 999px;
+
+    header .logo {
+      font-size: 27px;
+      font-weight: bold;
+      margin-bottom: 12px;
     }
-    .brand-icon {
-      display: grid; place-items: center; width: 34px; height: 34px;
-      border-radius: 11px; background: white; color: #315cf5; font-size: 20px;
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
     }
-    h1 { margin: 22px 0 6px; font-size: clamp(32px, 5vw, 46px); line-height: 1.12; }
-    .subtitle { margin: 0; color: #e5eaff; font-size: 17px; }
-    .updated { margin-top: 22px; font-size: 13px; color: #e5eaff; }
-    main { padding: 34px 0 52px; }
-    .intro {
-      padding: 22px 24px; background: white; border: 1px solid var(--line);
-      border-radius: 18px; box-shadow: 0 8px 28px rgba(32,55,120,.06);
-      margin-bottom: 18px;
+
+    header p {
+      color: #cbd5e1;
+      margin-bottom: 0;
     }
-    .intro p { margin: 0; }
-    .policy-card {
-      background: white; border: 1px solid var(--line); border-radius: 18px;
-      padding: 26px 28px; margin: 16px 0;
-      box-shadow: 0 8px 28px rgba(32,55,120,.045);
+
+    main {
+      padding: 35px;
     }
-    h2 { color: var(--ink); font-size: 19px; margin: 0 0 10px; }
-    p { margin: 8px 0; }
-    ul { margin: 10px 0 0; padding-left: 22px; }
-    li { padding: 3px 0; }
-    .contact {
-      background: var(--panel); border: 1px solid var(--line);
-      border-radius: 12px; padding: 16px 18px; margin-top: 12px;
+
+    h2 {
+      font-size: 20px;
+      color: #14213d;
+      margin-top: 32px;
+      margin-bottom: 12px;
     }
-    .contact p { margin: 4px 0; }
-    footer { padding: 0 0 32px; color: var(--muted); font-size: 13px; text-align: center; }
-    a { color: var(--blue); }
+
+    p, li {
+      font-size: 15px;
+      color: #465366;
+    }
+
+    ul {
+      padding-left: 23px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      display: inline-block;
+      background: #eaf2ff;
+      color: #2457a7;
+      padding: 7px 13px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+
+    .notice {
+      background: #f0f7ff;
+      border-left: 4px solid #3978d4;
+      padding: 16px 20px;
+      border-radius: 6px;
+      margin: 20px 0;
+    }
+
+    .notice p {
+      margin: 0;
+    }
+
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #f8fafc;
+      padding: 22px 35px;
+      border-top: 1px solid #e5eaf1;
+      text-align: center;
+      font-size: 13px;
+      color: #718096;
+    }
+
     @media (max-width: 600px) {
-      .hero { padding: 38px 0 34px; }
-      .policy-card { padding: 21px 19px; }
-      .intro { padding: 19px; }
+      body {
+        padding: 12px;
+      }
+
+      header, main {
+        padding: 24px 20px;
+      }
+
+      header h1 {
+        font-size: 26px;
+      }
+
+      h2 {
+        font-size: 18px;
+      }
+
+      footer {
+        padding: 20px;
+      }
     }
   </style>
 </head>
+
 <body>
-  <header class="hero">
-    <div class="hero-inner">
-      <div class="brand"><span class="brand-icon" aria-hidden="true">🔐</span> PASSWORD VAULT</div>
-      <h1>Privacy Policy</h1>
-      <p class="subtitle">Your passwords. Your control.</p>
-      <div class="updated">Last updated: November 30, 2026</div>
-    </div>
+
+<div class="container">
+
+  <header>
+    <div class="logo">🔐 PASSWORD VAULT</div>
+    <h1>Privacy Policy</h1>
+    <p>Your passwords. Your control.</p>
   </header>
 
   <main>
-    <section class="intro">
-      <p>This Privacy Policy explains how the Password Vault Chrome extension handles information when you use the extension to save, organize, search, copy, and autofill website login credentials.</p>
-    </section>
 
-    <section class="policy-card">
-      <h2>1. Information Stored</h2>
-      <p>Password Vault stores information that you choose to save, which may include:</p>
-      <ul>
-        <li>Website names and URLs associated with saved credentials</li>
-        <li>Usernames and email addresses</li>
-        <li>Passwords and other login credentials</li>
-        <li>Your extension preferences and settings</li>
-      </ul>
-    </section>
+    <span class="updated">Last updated: December 4, 2026</span>
 
-    <section class="policy-card">
-      <h2>2. Local Storage and Security</h2>
-      <p>Saved password records are stored locally in your Chrome browser using Chrome local storage. Password records are encrypted before storage using the encryption mechanism implemented in the extension.</p>
-      <p>Password Vault is designed to keep your saved credentials in your browser rather than in a central password database operated by the developer.</p>
-    </section>
+    <p>
+      This Privacy Policy explains how the Password Vault Chrome
+      Extension collects, stores, uses, and shares information
+      when you use its password management, recovery, import,
+      export, autofill, and backup features.
+    </p>
 
-    <section class="policy-card">
-      <h2>3. Data Collection and Sharing</h2>
-      <p>The extension does not send saved passwords or login credentials to the developer's servers or third-party services. We do not sell or share saved login credentials with advertisers or data brokers.</p>
-    </section>
+    <h2>1. Information We Handle</h2>
 
-    <section class="policy-card">
-      <h2>4. Autofill</h2>
-      <p>When you choose to use autofill, Password Vault interacts with login fields on the website you are using to fill the credentials you selected. This access is used to provide the extension's password-management and autofill features.</p>
-    </section>
+    <p>
+      Password Vault handles information that you voluntarily
+      enter or configure, which may include:
+    </p>
 
-    <section class="policy-card">
-      <h2>5. Import and Export</h2>
-      <p>You can use the extension's import and export features to move your password data. Keep exported files secure, as their contents may include sensitive information. The protection applied to exported files depends on the export format provided by the extension.</p>
-    </section>
+    <ul>
+      <li>Website names and website URLs.</li>
+      <li>Usernames and email addresses.</li>
+      <li>Passwords and other login credentials.</li>
+      <li>Master password used to unlock your vault.</li>
+      <li>Recovery question selections, recovery answers,
+          and recovery code information.</li>
+      <li>Extension preferences and security settings.</li>
+    </ul>
 
-    <section class="policy-card">
-      <h2>6. Your Choices</h2>
-      <p>You can manage or delete saved credentials using the features available in Password Vault. You can also change your master password and manage your extension settings.</p>
-    </section>
+    <p>
+      This information is used only to provide the password
+      management and security features of the extension.
+    </p>
 
-    <section class="policy-card">
-      <h2>7. Changes to This Policy</h2>
-      <p>This policy may be updated if the extension's features or data-handling practices change. The latest version will be published at this page with an updated date.</p>
-    </section>
+    <h2>2. Local Storage and Encryption</h2>
 
-    </main>
+    <p>
+      Password Vault stores your password vault locally in
+      Chrome browser storage. Your saved password records
+      are encrypted before being stored.
+    </p>
 
-  <footer>© 2026 Password Vault. All rights reserved.</footer>
+    <p>
+      The extension uses the Web Crypto API with AES-256-GCM
+      encryption and PBKDF2 using SHA-256 for key derivation.
+      The current implementation uses 600,000 PBKDF2 iterations
+      for newly created vaults.
+    </p>
+
+    <p>
+      Your vault encryption key is derived from your master
+      password. The developer does not operate a central
+      password database and does not receive your master
+      password or decrypted vault through a developer server.
+    </p>
+
+    <div class="notice">
+      <p>
+        <strong>Important:</strong> If you disable the
+        "Require Password on Open" setting, the current
+        extension implementation stores the master password
+        in Chrome local storage to restore your session.
+        This value is not encrypted by the vault encryption
+        mechanism. We recommend keeping this security setting
+        enabled.
+      </p>
+    </div>
+
+    <h2>3. Google Drive Backup</h2>
+
+    <p>
+      Password Vault provides an optional Google Drive backup
+      feature. You can enable this feature and authorize
+      Google Drive access through Google's authentication
+      process.
+    </p>
+
+    <ul>
+      <li>Google Drive backup is optional.</li>
+      <li>The extension uploads an encrypted backup of your
+          vault, not the decrypted password records.</li>
+      <li>The backup is encrypted using AES-256-GCM before
+          upload.</li>
+      <li>The extension requests the Google Drive file access
+          permission required to create backup files.</li>
+      <li>Google processes the backup through its Google Drive
+          service under Google's applicable terms and privacy
+          policy.</li>
+    </ul>
+
+    <p>
+      We do not operate or control Google's services.
+      Please review
+      <a href="https://policies.google.com/privacy"
+         target="_blank" rel="noopener noreferrer">
+        Google's Privacy Policy
+      </a>
+      for information about Google's data practices.
+    </p>
+
+    <h2>4. Autofill and Website Permissions</h2>
+
+    <p>
+      Password Vault provides an optional autofill feature
+      that fills login credentials into a website selected
+      by you.
+    </p>
+
+    <p>
+      The extension requests optional website access
+      permissions when you choose to open a saved website
+      and use autofill.
+    </p>
+
+    <p>
+      The selected username and password are temporarily
+      processed to fill the appropriate login fields.
+      This access is used only to provide the autofill
+      functionality requested by you.
+    </p>
+
+    <p>
+      Password Vault does not intentionally collect general
+      browsing history or monitor websites visited by you.
+    </p>
+
+    <h2>5. Import and Export</h2>
+
+    <p>
+      Password Vault allows you to import and export
+      password records.
+    </p>
+
+    <ul>
+      <li>CSV exports contain password information in
+          readable, unencrypted form.</li>
+      <li>Encrypted JSON backups are protected using
+          the vault encryption mechanism.</li>
+      <li>Imported files are processed locally in your browser.</li>
+    </ul>
+
+    <p>
+      You are responsible for keeping exported files secure.
+      Do not share exported CSV files because they may contain
+      usernames and passwords in readable form.
+    </p>
+
+    <h2>6. Recovery Information</h2>
+
+    <p>
+      Password Vault provides recovery questions and a
+      recovery code to help you recover access to your vault.
+    </p>
+
+    <p>
+      Recovery information is processed locally to derive
+      cryptographic recovery keys. Recovery metadata and
+      encrypted recovery information are stored in Chrome
+      storage. Recovery answers are not intentionally sent
+      to the developer's servers.
+    </p>
+
+    <p>
+      Keep your recovery code secure. Losing your master
+      password and recovery information may prevent you
+      from accessing your saved credentials.
+    </p>
+
+    <h2>7. Data Sharing and Third Parties</h2>
+
+    <p>
+      Password Vault does not sell user information or
+      share password records with advertisers, advertising
+      networks, or data brokers.
+    </p>
+
+    <p>
+      The extension does not use analytics or advertising
+      services to track users.
+    </p>
+
+    <p>
+      The only external service integration currently
+      provided for vault data is the optional Google Drive
+      backup feature. When you authorize a backup, the
+      encrypted backup is transmitted to Google Drive
+      to provide that feature.
+    </p>
+
+    <h2>8. Data Retention and Deletion</h2>
+
+    <p>
+      Your vault data remains in your browser storage until
+      you delete it using the available extension features
+      or remove the extension and its associated data.
+    </p>
+
+    <p>
+      Google Drive backup files are stored in your Google
+      Drive account. You can manage or delete those files
+      directly through Google Drive.
+    </p>
+
+    <p>
+      Exported files are stored wherever you choose to save
+      them and must be deleted separately.
+    </p>
+
+    <h2>9. Security</h2>
+
+    <p>
+      We use encryption and browser security mechanisms
+      designed to protect your stored credentials.
+      However, no software or storage system can guarantee
+      absolute security.
+    </p>
+
+    <p>
+      You should use a strong master password, keep your
+      recovery code secure, and avoid using the extension
+      on devices you do not trust.
+    </p>
+
+    <h2>10. Children's Privacy</h2>
+
+    <p>
+      Password Vault is not specifically designed to collect
+      personal information from children. We do not knowingly
+      collect personal information from children through
+      developer-operated servers.
+    </p>
+
+    <h2>11. Changes to This Privacy Policy</h2>
+
+    <p>
+      This Privacy Policy may be updated when extension
+      features or data handling practices change.
+      The latest version will be published on this page
+      with an updated date.
+    </p>
+
+    <h2>12. Chrome Web Store Limited Use Disclosure</h2>
+
+    <p>
+      The use of information received from Google APIs will
+      adhere to the Chrome Web Store User Data Policy,
+      including the Limited Use requirements.
+    </p>
+
+    <p>
+      User data is used only to provide or improve the
+      extension's disclosed password management,
+      security, autofill, recovery, and backup features.
+      We do not sell user data or use it for personalized
+      advertising, creditworthiness, or lending purposes.
+    </p>
+
+    <h2>13. Contact Information</h2>
+
+    <p>
+      If you have questions about this Privacy Policy
+      or the handling of your information, contact:
+    </p>
+
+    <p>
+      <strong>Developer:</strong> Ashish Rathod<br>
+      <strong>Product:</strong> Password Vault<br>
+      <strong>Email:</strong>
+      <a href="mailto:ashishrathodr@gmail.com">
+        ashishrathodr@gmail.com
+      </a>
+    </p>
+
+  </main>
+
+  <footer>
+    © 2026 Password Vault. All rights reserved.
+    <br>
+    Privacy Policy
+  </footer>
+
+</div>
+
 </body>
 </html>
